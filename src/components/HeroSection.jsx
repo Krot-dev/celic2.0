@@ -36,7 +36,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden mesh-gradient">
+    <section id="home" className="relative min-h-[100svh] flex items-center justify-center overflow-hidden mesh-gradient">
       {/* Dynamic Background Elements */}
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
         <div className="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-[100px] animate-float"></div>
@@ -56,23 +56,23 @@ const HeroSection = () => {
           <source src="/hero.webm" type="video/webm" />        </video>
       </div>
 
-      <div className="relative z-10 container mx-auto px-4 text-center py-24">
-        <div className="reveal-up space-y-10">
+      <div className="relative z-10 container mx-auto px-4 text-center py-16 md:py-24">
+        <div className="reveal-up space-y-6 md:space-y-10">
 
-          <h1 className="text-5xl md:text-8xl font-extrabold text-white leading-[1.1] tracking-tight max-w-5xl mx-auto">
+          <h1 className="text-[2rem] leading-tight sm:text-5xl md:text-7xl lg:text-8xl font-extrabold text-white leading-[1.1] tracking-tight max-w-5xl mx-auto">
             Sicherheit, die <br />
             <span className="text-primary ">Maßstäbe</span> setzt.
           </h1>
 
-          <p className="text-xl md:text-2xl text-white/70 max-w-2xl mx-auto font-medium leading-relaxed reveal-up reveal-delay-2">
+          <p className="text-lg md:text-2xl text-white/70 max-w-2xl mx-auto font-medium leading-relaxed reveal-up reveal-delay-2">
             Ihre Reparaturschlosserei und Sicherheitstechnik in Wien und Niederösterreich. Schnell vor Ort, transparent im Preis und kompromisslos in der Qualität.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-6 reveal-up reveal-delay-3">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 pt-2 md:pt-6 reveal-up reveal-delay-3">
             <MagneticButton strength={0.2}>
               <a
                 href="tel:+436603022555"
-                className="group relative bg-primary text-white premium-button px-12 py-5 text-xl font-extrabold flex items-center space-x-3"
+                className="group relative bg-primary text-white premium-button px-8 py-4 md:px-12 md:py-5 text-lg md:text-xl font-extrabold flex items-center justify-center space-x-3"
               >
                 <Phone size={24} className="group-hover:animate-bounce" />
                 <span>Jetzt Anrufen</span>
@@ -83,7 +83,7 @@ const HeroSection = () => {
             <MagneticButton strength={0.2}>
               <Link
                 to="/kontakt"
-                className="bg-primary text-white premium-button px-10 py-5 text-xl flex items-center justify-center space-x-4 group overflow-hidden relative shadow-[0_0_20px_rgba(16,185,129,0.3)] hover:shadow-[0_0_30px_rgba(16,185,129,0.5)]"
+                className="bg-primary text-white premium-button px-8 py-4 md:px-10 md:py-5 text-lg md:text-xl flex items-center justify-center space-x-4 group overflow-hidden relative shadow-[0_0_20px_rgba(16,185,129,0.3)] hover:shadow-[0_0_30px_rgba(16,185,129,0.5)]"
               >
                 <div className="absolute inset-0 bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
                 <span className="relative z-10">Kostenlos Beraten</span>
@@ -95,7 +95,7 @@ const HeroSection = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce opacity-30">
+      <div className="hidden md:block absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce opacity-30">
         <div className="w-6 h-10 border-2 border-foreground rounded-full flex justify-center p-1">
           <div className="w-1.5 h-3 bg-foreground rounded-full"></div>
         </div>

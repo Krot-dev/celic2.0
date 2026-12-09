@@ -55,64 +55,64 @@ const ContactSection = () => {
   };
 
   return (
-    <section id="contact" className="py-32 relative overflow-hidden bg-background mesh-gradient">
+    <section id="contact" className="py-16 md:py-24 lg:py-32 relative overflow-hidden bg-background mesh-gradient">
       {/* Background Blobs */}
-      <div className="absolute top-1/4 -right-20 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px] animate-float"></div>
+      <div className="absolute top-1/4 -right-20 w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-primary/5 rounded-full blur-[120px] animate-float"></div>
       <div className="absolute bottom-1/4 -left-20 w-[400px] h-[400px] bg-secondary/5 rounded-full blur-[100px] animate-float" style={{ animationDelay: '-3s' }}></div>
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="text-center mb-24 reveal-up">
+        <div className="text-center mb-12 md:mb-24 reveal-up">
           <div className="inline-block px-4 py-1.5 bg-primary/10 text-primary font-bold text-sm uppercase tracking-widest rounded-full mb-6">
             Ihr Fachmann vor Ort
           </div>
-          <h2 className="text-4xl md:text-6xl font-extrabold mb-6 text-foreground tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-6 text-foreground tracking-tight">
             Kontaktieren <span className="text-primary ">Sie uns</span>
           </h2>
           <div className="w-24 h-1.5 bg-secondary mx-auto mb-8 rounded-full"></div>
-          <p className="text-xl text-foreground/70 max-w-2xl mx-auto font-medium">
+          <p className="text-lg md:text-xl text-foreground/70 max-w-2xl mx-auto font-medium">
             Wir sind für Sie da. Kontaktieren Sie uns für kompetente Beratungen und erstklassigen Service.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 xl:gap-20 items-start">
           {/* Contact Information */}
-          <div className="space-y-12 reveal-left">
+          <div className="space-y-10 md:space-y-12 min-w-0 reveal-left">
             <div>
-              <h3 className="text-3xl font-extrabold mb-10 text-foreground tracking-tight">Kontaktinformationen</h3>
+              <h3 className="text-2xl md:text-3xl font-extrabold mb-8 md:mb-10 text-foreground tracking-tight">Kontaktinformationen</h3>
 
               <div className="space-y-8">
                 {[
                   { icon: Phone, title: 'Telefon', value: '+43 660 3022555', href: 'tel:+436603022555' },
                   { icon: Mail, title: 'E-Mail', value: 'schlosserei@celic.at', href: 'mailto:schlosserei@celic.at' },
                 ].map((item, idx) => (
-                  <div key={idx} className="flex items-center space-x-6 group">
+                  <div key={idx} className="flex items-center space-x-4 sm:space-x-6 group">
                     <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-all duration-300">
                       <item.icon size={28} className="text-primary group-hover:text-white transition-colors" />
                     </div>
-                    <div>
-                      <h4 className="text-base font-bold text-foreground/40 uppercase tracking-widest mb-1">{item.title}</h4>
-                      <a href={item.href} className="text-2xl font-extrabold text-foreground hover:text-primary transition-colors tracking-tight">
+                    <div className="min-w-0">
+                      <h4 className="text-sm sm:text-base font-bold text-foreground/40 uppercase tracking-widest mb-1">{item.title}</h4>
+                      <a href={item.href} className="text-lg sm:text-2xl font-extrabold text-foreground hover:text-primary transition-colors tracking-tight break-all sm:break-normal">
                         {item.value}
                       </a>
                     </div>
                   </div>
                 ))}
 
-                <div className="flex items-start space-x-6">
+                <div className="flex items-start space-x-4 sm:space-x-6">
                   <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center flex-shrink-0">
                     <MapPin size={28} className="text-primary" />
                   </div>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 xl:gap-8 min-w-0">
                     <div>
-                      <h4 className="text-sm font-bold text-foreground/40 uppercase tracking-widest mb-2">Standort Wien</h4>
+                      <h4 className="text-sm font-bold text-foreground/40 uppercase tracking-wider mb-2">Standort Wien</h4>
                       <p className="text-lg font-bold text-foreground leading-tight">
                         Adelheid-Popp-Gasse 16/1c<br />
                         1220 Wien, Österreich
                       </p>
                     </div>
                     <div>
-                      <h4 className="text-base font-bold text-foreground/40 uppercase tracking-widest mb-2">Standort Niederösterreich</h4>
-                      <p className="text-xl font-bold text-foreground leading-tight">
+                      <h4 className="text-sm font-bold text-foreground/40 uppercase tracking-wider mb-2">Standort Niederösterreich</h4>
+                      <p className="text-lg font-bold text-foreground leading-tight">
                         Bahnstraße 4<br />
                         2283 Obersiebenbrunn
                       </p>
@@ -120,13 +120,13 @@ const ContactSection = () => {
                   </div>
                 </div>
 
-                <div className="flex items-center space-x-6">
+                <div className="flex items-center space-x-4 sm:space-x-6">
                   <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center flex-shrink-0">
                     <Clock size={28} className="text-primary" />
                   </div>
                   <div>
                     <h4 className="text-sm font-bold text-foreground/40 uppercase tracking-widest mb-1">Öffnungszeiten</h4>
-                    <p className="text-lg font-bold text-foreground">
+                    <p className="text-base sm:text-lg font-bold text-foreground">
                       Mo-Fr: 08:00 - 12:00 | 13:00 - 17:00
                     </p>
                   </div>
@@ -135,7 +135,7 @@ const ContactSection = () => {
             </div>
 
             {/* Map */}
-            <div className="rounded-3xl overflow-hidden shadow-2xl h-80 border-4 border-white">
+            <div className="rounded-3xl overflow-hidden shadow-2xl h-64 sm:h-80 border-4 border-white dark:border-border">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2657.7685185032087!2d16.457536077267804!3d48.23033177125394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476cfbe010477959%3A0x49dddd8ffb37a99!2sSchlosserei%20Celic%20GmbH!5e0!3m2!1sde!2sat!4v1761302221533!5m2!1sde!2sat"
                 width="100%"
@@ -150,17 +150,17 @@ const ContactSection = () => {
           </div>
 
           {/* Contact Form */}
-          <div className="premium-card p-12 bg-card border-none dark:border dark:border-white/5 reveal-scale reveal-delay-2">
-            <h3 className="text-3xl font-extrabold mb-4 text-foreground tracking-tight">Nachricht senden</h3>
-            <p className="text-foreground/50 mb-10 font-medium text-lg">Hinterlassen Sie uns eine Nachricht, wir melden uns umgehend.</p>
+          <div className="premium-card p-6 sm:p-8 md:p-12 bg-card border-none dark:border dark:border-white/5 reveal-scale reveal-delay-2">
+            <h3 className="text-2xl md:text-3xl font-extrabold mb-4 text-foreground tracking-tight">Nachricht senden</h3>
+            <p className="text-foreground/50 mb-8 md:mb-10 font-medium text-base md:text-lg">Hinterlassen Sie uns eine Nachricht, wir melden uns umgehend.</p>
 
-            <form onSubmit={handleSubmit} className="space-y-8">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <form onSubmit={handleSubmit} className="space-y-6 md:space-y-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
                 <div className="space-y-3">
-                  <label htmlFor="name" className="text-base font-bold text-foreground/40 uppercase tracking-widest ml-1">Name *</label>
+                  <label htmlFor="name" className="text-sm font-bold text-foreground/40 uppercase tracking-widest ml-1">Name *</label>
                   <input
                     type="text" id="name" name="name" value={formData.name} onChange={handleChange} required
-                    className="w-full px-6 py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground text-lg"
+                    className="w-full px-4 sm:px-6 py-3 sm:py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground"
                     placeholder="Ihr Name"
                   />
                 </div>
@@ -168,7 +168,7 @@ const ContactSection = () => {
                   <label htmlFor="email" className="text-sm font-bold text-foreground/40 uppercase tracking-widest ml-1">E-Mail *</label>
                   <input
                     type="email" id="email" name="email" value={formData.email} onChange={handleChange} required
-                    className="w-full px-6 py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground"
+                    className="w-full px-4 sm:px-6 py-3 sm:py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground"
                     placeholder="E-Mail Adresse"
                   />
                 </div>
@@ -178,7 +178,7 @@ const ContactSection = () => {
                 <label htmlFor="phone" className="text-sm font-bold text-foreground/40 uppercase tracking-widest ml-1">Telefon</label>
                 <input
                   type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange}
-                  className="w-full px-6 py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground"
+                  className="w-full px-4 sm:px-6 py-3 sm:py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground"
                   placeholder="+43 123 456 789"
                 />
               </div>
@@ -187,7 +187,7 @@ const ContactSection = () => {
                 <label htmlFor="message" className="text-sm font-bold text-foreground/40 uppercase tracking-widest ml-1">Nachricht *</label>
                 <textarea
                   id="message" name="message" value={formData.message} onChange={handleChange} required rows="5"
-                  className="w-full px-6 py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground resize-none"
+                  className="w-full px-4 sm:px-6 py-3 sm:py-4 bg-background border border-border rounded-2xl focus:ring-2 focus:ring-primary/20 transition-all font-bold placeholder:text-foreground/20 text-foreground resize-none"
                   placeholder="Wie können wir Ihnen helfen?"
                 ></textarea>
               </div>
@@ -195,7 +195,7 @@ const ContactSection = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-primary text-white premium-button py-5 text-xl font-bold hover:bg-emerald-950 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full bg-primary text-white premium-button py-4 md:py-5 text-lg md:text-xl font-bold hover:bg-emerald-950 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? 'Wird gesendet...' : 'Anfrage absenden'}
               </button>

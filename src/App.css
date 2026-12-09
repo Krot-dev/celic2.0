@@ -15,6 +15,9 @@ body {
 
 .App {
   min-height: 100vh;
+  /* Safety net against horizontal scrolling on mobile. "clip" (unlike
+     "hidden") doesn't create a scroll container, so the sticky header keeps working. */
+  overflow-x: clip;
 }
 
 

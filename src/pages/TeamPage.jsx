@@ -11,14 +11,14 @@ const TeamPage = () => {
     return (
         <div className="min-h-screen bg-background text-foreground transition-all duration-1000">
             <Header />
-            <div className="pt-20">
+            <div>
                 <TeamSection />
 
                 {/* Team Philosophy */}
-                <section className="py-24 bg-card/30">
+                <section className="py-16 md:py-24 bg-card/30">
                     <div className="container mx-auto px-4 text-center">
-                        <h2 className="text-4xl font-extrabold mb-12">Unsere <span className="text-primary">Philosophie</span></h2>
-                        <div className="max-w-3xl mx-auto space-y-6 text-xl text-foreground/70 leading-relaxed font-medium">
+                        <h2 className="text-3xl md:text-4xl font-extrabold mb-8 md:mb-12">Unsere <span className="text-primary">Philosophie</span></h2>
+                        <div className="max-w-3xl mx-auto space-y-6 text-lg md:text-xl text-foreground/70 leading-relaxed font-medium">
                             <p>
                                 Hinter jedem erfolgreichen Projekt steht ein starkes Team. Bei Celic GmbH fördern wir unsere Mitarbeiter und investieren kontinuierlich in Ausbildung und modernste Ausrüstung.
                             </p>
