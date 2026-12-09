@@ -21,16 +21,16 @@ const TestimonialsSection = () => {
   ];
 
   return (
-    <section id="testimonials" className="py-32 relative overflow-hidden bg-background mesh-gradient">
+    <section id="testimonials" className="py-16 md:py-24 lg:py-32 relative overflow-hidden bg-background mesh-gradient">
       {/* Background Blobs */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[150px]"></div>
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="text-center mb-24 reveal-up">
+        <div className="text-center mb-12 md:mb-24 reveal-up">
           <div className="inline-block px-4 py-1.5 bg-primary/10 text-primary font-bold text-xs uppercase tracking-widest rounded-full mb-6">
             Kundenmeinungen
           </div>
-          <h2 className="text-4xl md:text-6xl font-extrabold mb-8 text-foreground tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-8 text-foreground tracking-tight">
             Was unsere <span className="text-primary">Kunden sagen</span>
           </h2>
           <div className="w-24 h-1.5 bg-secondary mx-auto rounded-full"></div>
@@ -40,7 +40,7 @@ const TestimonialsSection = () => {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className={`premium-card p-10 relative reveal-scale reveal-delay-${index + 1}`}
+              className={`premium-card p-6 sm:p-10 relative reveal-scale reveal-delay-${index + 1}`}
             >
               <Quote size={48} className="text-primary/10 absolute top-10 right-10" />
               <div className="flex mb-6">

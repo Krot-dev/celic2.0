@@ -73,6 +73,16 @@ h2 {
     font-family: 'Bank Gothic', sans-serif;
 }
 
+/* Long German compound words (e.g. "Leistungsübersicht") must never
+   overflow narrow screens: hyphenate (needs <html lang="de">), else break. */
+h1,
+h2,
+h3,
+h4 {
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
 h3,
 h4,
 h5,
@@ -113,6 +123,7 @@ code {
     }
 
     .dark {
+        color-scheme: dark;
         --background: 222 47% 4%;
         /* Dark background #0b0c0c approximate */
         --foreground: 210 40% 98%;

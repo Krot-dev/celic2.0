@@ -12,14 +12,14 @@ const ContactPage = () => {
     return (
         <div className="min-h-screen bg-background text-foreground transition-all duration-1000">
             <Header />
-            <div className="pt-20">
+            <div>
                 <ContactSection />
 
                 {/* Office Info */}
-                <section className="py-24 bg-card/30">
+                <section className="py-16 md:py-24 bg-card/30">
                     <div className="container mx-auto px-4">
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                            <div className="premium-card p-10 flex flex-col items-center text-center">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                            <div className="premium-card p-6 sm:p-10 flex flex-col items-center text-center">
                                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
                                     <Phone size={32} />
                                 </div>
@@ -27,7 +27,7 @@ const ContactPage = () => {
                                 <p className="text-foreground/70 font-medium">+43 660 3022555</p>
                             </div>
 
-                            <div className="premium-card p-10 flex flex-col items-center text-center">
+                            <div className="premium-card p-6 sm:p-10 flex flex-col items-center text-center">
                                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
                                     <Mail size={32} />
                                 </div>
@@ -35,7 +35,7 @@ const ContactPage = () => {
                                 <p className="text-foreground/70 font-medium">office@celic.at</p>
                             </div>
 
-                            <div className="premium-card p-10 flex flex-col items-center text-center">
+                            <div className="premium-card p-6 sm:p-10 flex flex-col items-center text-center">
                                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
                                     <MapPin size={32} />
                                 </div>
@@ -43,7 +43,7 @@ const ContactPage = () => {
                                 <p className="text-foreground/70 font-medium">Adelheid-Popp-Gasse 16/1c<br />1220 Wien</p>
                             </div>
 
-                            <div className="premium-card p-10 flex flex-col items-center text-center">
+                            <div className="premium-card p-6 sm:p-10 flex flex-col items-center text-center">
                                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
                                     <Clock size={32} />
                                 </div>
