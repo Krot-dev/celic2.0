@@ -117,7 +117,7 @@ code {
         --destructive-foreground: 210 40% 98%;
         --border: 161 94% 90%;
         --input: 161 94% 90%;
-        --ring: 161 94% 20%;
+        --ring: 149 100% 20%;
         --accent-dark: #131515;
         --radius: 0.75rem;
     }
@@ -132,9 +132,9 @@ code {
         --card-foreground: 210 40% 98%;
         --popover: 222 47% 4%;
         --popover-foreground: 210 40% 98%;
-        --primary: 161 94% 30%;
-        /* Brighter Emerald for Dark Mode */
-        --primary-foreground: 161 94% 98%;
+        --primary: 149 100% 32%;
+        /* Same brand green as light mode and the logo; contrast on the dark background is 6:1 */
+        --primary-foreground: 210 40% 98%;
         --secondary: 45 93% 47%;
         --secondary-foreground: 222 47% 11%;
         --muted: 222 47% 10%;
@@ -145,7 +145,7 @@ code {
         --destructive-foreground: 210 40% 98%;
         --border: 222 47% 12%;
         --input: 222 47% 12%;
-        --ring: 161 94% 30%;
+        --ring: 149 100% 32%;
     }
 }
 

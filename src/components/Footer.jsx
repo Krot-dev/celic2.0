@@ -83,10 +83,13 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <p className="text-foreground/30 font-bold text-sm text-center md:text-left">© 2026 Celic GmbH. Alle Rechte vorbehalten.</p>
             <div className="flex flex-wrap justify-center gap-x-8 gap-y-2">
-              {['Datenschutz', 'Impressum', 'AGB'].map((label) => (
-                <a key={label} href="#" className="text-foreground/30 font-bold text-sm hover:text-primary transition-colors underline decoration-foreground/10 underline-offset-4">
-                  {label}
-                </a>
+              {[
+                { label: 'Datenschutz', path: '/datenschutz' },
+                { label: 'Impressum', path: '/impressum' }
+              ].map((item) => (
+                <Link key={item.path} to={item.path} className="text-foreground/30 font-bold text-sm hover:text-primary transition-colors underline decoration-foreground/10 underline-offset-4">
+                  {item.label}
+                </Link>
               ))}
             </div>
           </div>
